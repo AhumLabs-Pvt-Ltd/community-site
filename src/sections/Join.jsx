@@ -1,3 +1,4 @@
+import OutArrow from "./OutArrow.jsx";
 import Section from "./Section.jsx";
 import { join } from "../content.js";
 
@@ -53,9 +54,10 @@ export default function Join() {
       </ol>
       <a
         href={join.cta.href}
-        className="hd-btn primary clicky hr2 mt-8 inline-block text-2xl no-underline"
+        className="hd-btn primary clicky hr2 mt-8 inline-flex items-center gap-2 text-2xl no-underline"
       >
         {join.cta.label}
+        <OutArrow className="h-4 w-4" stroke="currentColor" strokeWidth={3} />
       </a>
     </Section>
   );
