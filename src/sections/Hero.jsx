@@ -1,6 +1,7 @@
 import Drawing from "../handdrawn/Drawing.jsx";
 import { hero } from "../content.js";
 import { heroScene } from "../scenes.js";
+import OutArrow from "./OutArrow.jsx";
 
 export default function Hero() {
   return (
@@ -11,9 +12,10 @@ export default function Hero() {
         <p className="mt-4 text-muted">{hero.body}</p>
         <a
           href={hero.cta.href}
-          className="hd-btn primary clicky hr1 mt-8 inline-block text-2xl no-underline"
+          className="hd-btn primary clicky hr1 mt-8 inline-flex items-center gap-2 text-2xl no-underline"
         >
           {hero.cta.label}
+          <OutArrow className="h-4 w-4" stroke="currentColor" strokeWidth={3} />
         </a>
       </div>
       <Drawing
