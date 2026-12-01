@@ -7,11 +7,13 @@ const WAVES = {
   repos: "M4 7 C 22 12, 38 3, 57 8 C 76 13, 92 4, 110 9 C 122 12, 131 7, 138 9",
   "build-days": "M2 8 C 18 4, 36 11, 55 7 C 74 3, 90 11, 108 8 C 121 6, 130 10, 136 7",
   join: "M5 9 C 24 4, 40 12, 60 7 C 78 3, 94 10, 112 6 C 124 4, 132 8, 138 6",
+  contributors: "M3 7 C 19 11, 37 4, 56 9 C 74 13, 91 5, 109 8 C 121 10, 130 6, 137 8",
 };
 const DEFAULT_WAVE = WAVES.building;
 
 // Static on purpose: sections already settle in once on scroll, and the line sits next to text.
-function HeadingWave({ id }) {
+// The footer's Contributors card uses it too, so every h2 on the page is underlined alike.
+export function HeadingWave({ id }) {
   return (
     <svg
       viewBox="0 0 140 14"
