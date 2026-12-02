@@ -2,6 +2,7 @@ import Drawing from "../handdrawn/Drawing.jsx";
 import { contributors, footer } from "../content.js";
 import { sleepingOwl, wakingOwl } from "../scenes.js";
 import OutArrow from "./OutArrow.jsx";
+import { HeadingWave } from "./Section.jsx";
 
 // Each name tag gets a slightly different wobbly border, like the cards elsewhere.
 const SHAPES = ["hr1", "hr3", "hr2"];
@@ -35,6 +36,7 @@ export default function Footer() {
     <footer className="mx-auto max-w-5xl px-4 pt-8 pb-16">
       <div className="hd-card hr2">
         <h2 className="text-4xl">{footer.contributorsTitle}</h2>
+        <HeadingWave id="contributors" />
         {contributors.length > 0 ? (
           // On narrow screens the owl sits above the name tags instead of beside them, so the
           // card keeps its animal without squeezing long handles onto two lines.
