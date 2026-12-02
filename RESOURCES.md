@@ -1,7 +1,7 @@
 # Resources for maritime developers
 
 A short, annotated list of open data, standards and tools that are useful when building
-maritime software. Primary sources first. Last checked: 2026-11-25. Spot a dead link or a
+maritime software. Primary sources first. Last checked: 2026-12-02. Spot a dead link or a
 missing gem? Open an issue or a pull request.
 
 ## Open data
@@ -24,6 +24,9 @@ missing gem? Open an issue or a pull request.
 - [EMODnet Human Activities: vessel density](https://emodnet.ec.europa.eu/en/human-activities):
   monthly maps of ship hours per square kilometre in EU waters, by ship type, built from AIS.
   Handy for heatmaps without handling raw tracks. CC BY 4.0; gridded totals only.
+- [NOAA ENC chart downloader](https://charts.noaa.gov/ENCs/ENCs.shtml): free official
+  electronic navigational charts for US waters in S-57 format, one zip per chart or by region,
+  updated weekly. Real chart data to test an S-57 reader against.
 
 ## Standards
 
@@ -33,6 +36,12 @@ missing gem? Open an issue or a pull request.
 - [IHO on GitHub](https://github.com/iho-ohi): working repos for S-100 and its product
   specifications, feature catalogues and validation checks. Not the published editions, but
   the best place to see how the standards are built and discussed.
+- [IHO S-100 Resources](https://iho-ohi.github.io/S100Resources/): the IHO's page for
+  developers implementing S-100 product specifications: latest editions, test datasets and
+  the S-100 testbed, in one place.
+- [UKHO ADMIRALTY S-100 trial data](https://www.admiralty.co.uk/access-data/s-100): free
+  S-100 trial data sets for testing and evaluation (not for navigation), aimed at ECDIS and
+  software makers.
 - [NOAA S-100 developer page](https://marinenavigation.noaa.gov/developer.html): NOAA's notes
   and sample data for building S-100 products.
 - [IMO Compendium on Facilitation and Electronic Business](https://www.imo.org/en/OurWork/Facilitation/Pages/IMOCompendium.aspx):
@@ -78,6 +87,11 @@ missing gem? Open an issue or a pull request.
   NMEA 2000 messages (Apache-2.0).
 - [MovingPandas](https://movingpandas.org/): Python library for trajectories: split voyages,
   find stops, smooth tracks. A good fit for AIS analysis (BSD-3-Clause).
+- [GDAL S-57 driver](https://gdal.org/en/stable/drivers/vector/s57.html): reads S-57 ENC
+  cells as vector layers (one per S-57 object class), from C/C++, Python (`osgeo.ogr`) or
+  `ogr2ogr`. The easiest way to turn a chart into GeoJSON.
+- [s100py](https://github.com/noaa-ocs-s100/s100py): NOAA's Python API for writing S-100
+  HDF5 products: S-102 bathymetry, S-104 water levels and S-111 currents (CC0-1.0).
 
 ## Papers and benchmarks
 
