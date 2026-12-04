@@ -57,3 +57,11 @@
 .hd-tile:focus-visible {
   transform: rotate(-0.7deg) translateY(-3px);
 }
+
+/* Selected text looks like a highlighter pen stroke: the kit's warm --beam yellow instead of
+   the browser's default blue. The text stays a fixed dark ink so it reads on the light-mode
+   and the dark-mode beam alike. */
+::selection {
+  background: var(--beam);
+  color: #1f1d1a;
+}
