@@ -21,6 +21,12 @@
   font-size: 17px;
 }
 
+/* Paragraphs wrap so the last line doesn't end with a single stranded word, like a hand-set
+   page. Headings already balance (from the kit). Browsers without support wrap as before. */
+.hd-page p {
+  text-wrap: pretty;
+}
+
 /* The "Ahum" wordmark: the one place the logo gradient is allowed, with an ink outline. */
 .wordmark {
   font-family: var(--display);
