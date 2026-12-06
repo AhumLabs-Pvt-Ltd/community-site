@@ -72,6 +72,7 @@ function bunting(x1, x2, y, sag, n) {
 }
 
 // Build days: three critters at one table, laptops out, bunting strung up above them.
+// The table legs stand on a pen ground line, like the "What we're building" scenes.
 export const buildDaysScene = `
   ${bunting(18, 302, 6, 10, 11)}
   ${poke(70, 66, 0.9, critter("fox", "work", props.cap()))}
@@ -80,7 +81,8 @@ export const buildDaysScene = `
   <path class="ln wood" d="M20,116 L300,116 L292,130 L28,130 Z"/>
   <rect class="ln washf" x="98" y="96" width="34" height="18" rx="3"/>
   <rect class="ln washf" x="188" y="96" width="34" height="18" rx="3"/>
-  <path class="ln nf" d="M44,130 L40,160 M276,130 L280,160"/>`;
+  <path class="ln nf" d="M44,130 L40,160 M276,130 L280,160"/>
+  ${ground(16, 304, 160)}`;
 
 // Empty contributors list.
 export const sleepingOwl = `${poke(60, 46, 1, critter("owl", "sleep", props.mug()))}${ground(10, 110, 112)}`;

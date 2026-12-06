@@ -15,7 +15,7 @@ export default function BuildDays() {
           ))}
         </div>
         <Drawing
-          viewBox="0 0 320 164"
+          viewBox="0 0 320 168"
           scene={buildDaysScene}
           label="Three critters working together at a table with laptops, planning a build day."
           className="hd-card hr3"
