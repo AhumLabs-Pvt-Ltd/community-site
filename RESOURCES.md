@@ -1,7 +1,7 @@
 # Resources for maritime developers
 
 A short, annotated list of open data, standards and tools that are useful when building
-maritime software. Primary sources first. Last checked: 2026-12-02. Spot a dead link or a
+maritime software. Primary sources first. Last checked: 2026-12-09. Spot a dead link or a
 missing gem? Open an issue or a pull request.
 
 ## Open data
@@ -27,6 +27,15 @@ missing gem? Open an issue or a pull request.
 - [NOAA ENC chart downloader](https://charts.noaa.gov/ENCs/ENCs.shtml): free official
   electronic navigational charts for US waters in S-57 format, one zip per chart or by region,
   updated weekly. Real chart data to test an S-57 reader against.
+- [THETIS-MRV public emission reports](https://mrv.emsa.europa.eu/) (EMSA): yearly CO2,
+  fuel use and energy-efficiency figures per ship for voyages to and from EU ports, published
+  under the EU MRV regulation and downloadable as a spreadsheet. Good for emissions dashboards
+  keyed on IMO number. [About THETIS-MRV](https://www.emsa.europa.eu/thetis-mrv.html).
+- [Copernicus Marine Service](https://marine.copernicus.eu/): free ocean forecasts and history
+  (currents, waves, wind-driven drift, sea temperature, sea ice). Pull data with the
+  [Copernicus Marine Toolbox](https://toolbox-docs.marine.copernicus.eu/en/stable/usage/quickoverview.html)
+  (`pip install copernicusmarine`, CLI and Python API; free account needed;
+  [source](https://github.com/mercator-ocean/copernicus-marine-toolbox), EUPL-1.2).
 
 ## Standards
 
@@ -47,6 +56,11 @@ missing gem? Open an issue or a pull request.
 - [IMO Compendium on Facilitation and Electronic Business](https://www.imo.org/en/OurWork/Facilitation/Pages/IMOCompendium.aspx):
   the IMO Data Set and Reference Data Model behind electronic ship-to-port reporting (FAL
   forms, crew and passenger lists, and more). Start here for port-call data models.
+- [DCSA Port Call standard](https://dcsa.org/standards/jit-port-call/) (formerly Just-in-Time
+  Port Call): an open data model and API for exchanging port-call timestamps (estimated,
+  requested, planned, actual) between ships, terminals and ports, so a ship can slow down and
+  arrive just in time. Start with the
+  [implementation guide](https://developer.dcsa.org/implementing-port-call); free to use.
 - NMEA 0183 / IEC 61162-1 define the sentences ships' instruments talk in (AIS arrives as
   `!AIVDM` sentences). The specs are paid; the open tools below implement them.
 
