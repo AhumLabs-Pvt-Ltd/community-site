@@ -1,7 +1,7 @@
 # Resources for maritime developers
 
 A short, annotated list of open data, standards and tools that are useful when building
-maritime software. Primary sources first. Last checked: 2026-12-09. Spot a dead link or a
+maritime software. Primary sources first. Last checked: 2026-12-16. Spot a dead link or a
 missing gem? Open an issue or a pull request.
 
 ## Open data
@@ -36,6 +36,18 @@ missing gem? Open an issue or a pull request.
   [Copernicus Marine Toolbox](https://toolbox-docs.marine.copernicus.eu/en/stable/usage/quickoverview.html)
   (`pip install copernicusmarine`, CLI and Python API; free account needed;
   [source](https://github.com/mercator-ocean/copernicus-marine-toolbox), EUPL-1.2).
+- [GEBCO gridded bathymetry](https://www.gebco.net/data-products/gridded-bathymetry-data):
+  a global ocean and land elevation grid at 15 arc-second spacing, released yearly (the
+  GEBCO_2026 Grid is current). Download the whole world as netCDF or GeoTIFF, or pick an area
+  in the download app. Public domain; cite the release DOI. Good for depth shading and
+  "is this water deep enough?" checks, not for navigation.
+- [UN/LOCODE as CSV](https://github.com/datasets/un-locode): the UN's five-character codes
+  for ports and other trade locations (`INNSA` is Nhava Sheva), mirrored from UNECE as tidy
+  CSV files with coordinates and a function column that says whether a place is a port. The
+  README lists the gotchas (`NA` is Namibia, not "missing").
+- [ITU MARS](https://www.itu.int/en/ITU-R/terrestrial/mars/Pages/default.aspx): the ITU's
+  free lookup of ship stations notified to it, searchable by MMSI, call sign, IMO number or
+  ship name. Useful for checking the identity behind an AIS MMSI by hand; no bulk API.
 
 ## Standards
 
@@ -63,6 +75,10 @@ missing gem? Open an issue or a pull request.
   [implementation guide](https://developer.dcsa.org/implementing-port-call); free to use.
 - NMEA 0183 / IEC 61162-1 define the sentences ships' instruments talk in (AIS arrives as
   `!AIVDM` sentences). The specs are paid; the open tools below implement them.
+- [OpenStreetMap seamarks](https://wiki.openstreetmap.org/wiki/Seamarks): the tagging
+  scheme for buoys, lights, beacons and harbours in OpenStreetMap, modelled on IHO S-57
+  object classes. The open data behind [OpenSeaMap](https://www.openseamap.org/); query it
+  with Overpass for a free (not official) layer of aids to navigation.
 
 ## Regulations going digital
 
